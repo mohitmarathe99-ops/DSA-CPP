@@ -1,5 +1,6 @@
 class Solution {
 private:
+//chill we didnt alter
     bool bfs(int startR, int startC, vector<vector<char>>& grid, vector<vector<int>>& vis) {
         int m = grid.size();
         int n = grid[0].size();
