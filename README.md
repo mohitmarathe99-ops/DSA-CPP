@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1539-kth-missing-positive-number) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2104-sum-of-subarray-ranges](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Quicksort
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -341,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Binary Tree
 |  |
 | ------- |
@@ -380,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## DP on Trees
 |  |
 | ------- |
