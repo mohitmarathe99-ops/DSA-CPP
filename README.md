@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0424-longest-repeating-character-replacement) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Dynamic Programming
 |  |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0992-subarrays-with-k-different-integers) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Binary Search
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Divide and Conquer
 |  |
@@ -267,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Prefix Sum
 |  |
@@ -353,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0785-is-graph-bipartite) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Binary Tree
 |  |
@@ -394,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 ## DP on Trees
 |  |
