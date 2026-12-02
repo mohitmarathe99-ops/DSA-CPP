@@ -13,6 +13,8 @@ private:
     }
 public:
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
+        ios_base::sync_with_stdio(false);
+        cin.tie(NULL);
         int n = s.size();
         vector<vector<int>> adj(n);
         for (auto& p : pairs) {
