@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0424-longest-repeating-character-replacement) |
 | [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0542-01-matrix) |
 | [0907-sum-of-subarray-minimums](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0907-sum-of-subarray-minimums) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Recursion
 |  |
 | ------- |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0860-lemonade-change) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Stack
 |  |
