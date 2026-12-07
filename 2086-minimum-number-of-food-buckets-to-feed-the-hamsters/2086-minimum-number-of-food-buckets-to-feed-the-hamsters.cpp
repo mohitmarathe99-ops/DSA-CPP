@@ -1,6 +1,8 @@
 class Solution {
 public:
     int minimumBuckets(string hamsters) {
+        ios_base::sync_with_stdio(false);
+        cin.tie(NULL);
         int n = hamsters.size();
         int buckets = 0;
         for (int i = 0; i < n; i++) {
