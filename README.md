@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1248-count-number-of-nice-subarrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2301-match-substring-after-replacement) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
