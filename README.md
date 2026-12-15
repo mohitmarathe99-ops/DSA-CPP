@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1971-find-if-path-exists-in-graph) |
 ## Prefix Sum
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -425,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
@@ -514,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0785-is-graph-bipartite) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
