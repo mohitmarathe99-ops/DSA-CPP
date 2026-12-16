@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0542-01-matrix) |
 | [0907-sum-of-subarray-minimums](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/0907-sum-of-subarray-minimums) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2301-match-substring-after-replacement) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
