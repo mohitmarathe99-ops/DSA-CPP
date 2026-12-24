@@ -15,14 +15,14 @@ private:
         if (node == nullptr) {
             return; 
         }
-        
         inorder(node->left, result); 
         result.push_back(node->val); 
         inorder(node->right, result);  
     }
-
 public:
     vector<int> inorderTraversal(TreeNode* root) {
+        ios::sync_with_stdio(false);
+cin.tie(nullptr);
         vector<int> result;
         inorder(root, result);
         return result;
