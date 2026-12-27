@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/1248-count-number-of-nice-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/mohitmarathe99-ops/DSA-CPP/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
